@@ -29,11 +29,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 09ee359440c122702a6ce83708c98af3862c9cc9
 workflow-type: tm+mt
-source-wordcount: 724
+source-wordcount: '727'
 ht-degree: 39%
-
 ---
-
 # Voraussetzungen für den Besucher-ID-Service von Adobe {#requirements-for-the-experience-cloud-id-service}
 
 Lesen Sie diesen Abschnitt, um sicherzustellen, dass Sie die richtigen Lösungen, Services und Code-Versionen verwenden, die der Besucher-ID-Service erfordert.
@@ -50,9 +48,9 @@ Siehe [Tags](https://experienceleague.adobe.com/docs/experience-platform/tags/ho
 
 Bei nicht standardmäßigen oder manuellen Implementierungen müssen Sie den Besucher-ID-Dienst wie in diesem Handbuch beschrieben einrichten. Wie bei den Standard-Implementierungsrichtlinien oben führt eine falsche Code-Platzierung und ein falsches Laden zu einer nicht unterstützten Implementierung.
 
-## CX-Unternehmensanforderungen: IMS-Organisations-ID {#section-a02f537129a64ffbb690d5738d360c26}
+## CX Enterprise-Anforderungen: IMS-Organisations-ID {#section-a02f537129a64ffbb690d5738d360c26}
 
-Um den Besucher-ID-Dienst verwenden zu können, muss Ihr Unternehmen für CX Enterprise aktiviert sein und über eine IMS-Organisations-ID verfügen. Überprüfen Sie die folgende Liste, wenn Sie sich bezüglich des CX Enterprise-Status Ihres Unternehmens nicht sicher sind und Ihre IMS-Organisations-ID finden müssen.
+Um den Besucher-ID-Dienst nutzen zu können, muss Ihr Unternehmen für CX Enterprise aktiviert sein und über eine IMS-Organisations-ID verfügen. Überprüfen Sie die folgende Liste, wenn Sie sich bezüglich des CX Enterprise-Status Ihres Unternehmens nicht sicher sind und Ihre IMS-Organisations-ID finden müssen.
 
 >[!IMPORTANT]
 >
@@ -68,15 +66,15 @@ Um den Besucher-ID-Dienst verwenden zu können, muss Ihr Unternehmen für CX Ent
  <tbody> 
   <tr> 
    <td colname="col1"> <p> <b>Aktiviert</b> </p> </td> 
-   <td colname="col2"> <p>Wenn Ihr Unternehmen für CX Enterprise aktiviert ist, Sie jedoch nicht über Ihre IMS-Organisations-ID verfügen, finden Sie weitere Informationen unter <a href="https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/organizations.html?lang=de" format="https" scope="external"> Organisations-</a> (scrollen Sie nach unten zum Abschnitt <i>Suchen Ihrer Organisations-ID</i>). </p> </td> 
+   <td colname="col2"> <p>Wenn Ihr Unternehmen für CX Enterprise aktiviert ist, Sie aber nicht über Ihre IMS-Organisations-ID verfügen, finden Sie weitere Informationen unter <a href="https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/organizations.html?lang=de" format="https" scope="external"> Organisations-IDs</a> (scrollen Sie nach unten zum Abschnitt <i>Organisations-ID suchen</i>). </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p> <b>Nicht sicher</b> </p> </td> 
-   <td colname="col2"> <p> Wenn Sie den CX-Enterprise-Status Ihres Unternehmens nicht kennen, fragen Sie die Person, die Ihr Adobe-Konto verwaltet, ob sich Mitglieder Ihres Unternehmens unter <a href="https://experiencecloud.adobe.com" format="https" scope="external"> marketing.adobe.com</a> mit einer Adobe ID anmelden können. Wenn möglich, sind Sie aktiviert und ein Administrator kann Ihre IMS-Organisations-ID anzeigen. Die IMS-Organisations-ID finden Sie im Abschnitt „Administration-Seite“ in <a href="https://experienceleague.adobe.com/docs/core-services/interface/experience-cloud.html?lang=de" format="https" scope="external"> CX Enterprise Administration</a>. </p> </td> 
+   <td colname="col2"> <p> Wenn Sie den CX Enterprise-Status Ihres Unternehmens nicht kennen, fragen Sie die Person, die Ihr Adobe-Konto verwaltet, ob sich Mitglieder Ihres Unternehmens unter <a href="https://experiencecloud.adobe.com" format="https" scope="external"> marketing.adobe.com</a> mit einer Adobe ID anmelden können. Wenn möglich, sind Sie aktiviert und ein Administrator kann Ihre IMS-Organisations-ID anzeigen. Die IMS-Organisations-ID finden Sie im Abschnitt „Administrationsseite“ in <a href="https://experienceleague.adobe.com/docs/core-services/interface/experience-cloud.html?lang=de" format="https" scope="external"> CX Enterprise-Administration</a>. </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p> <b>Nicht aktiviert</b> </p> </td> 
-   <td colname="col2"> <p> Wenn Ihr Unternehmen für CX Enterprise nicht aktiviert ist, finden Sie weitere Informationen zum Einstieg unter <a href="https://experienceleague.adobe.com/docs/core-services/interface/about-core-services/core-services.html?lang=de" format="https" scope="external"> Core Services - </a> Lösungen . </p> </td> 
+   <td colname="col2"> <p> Wenn Ihr Unternehmen nicht für CX Enterprise aktiviert ist, finden Sie weitere Informationen zum Einstieg unter <a href="https://experienceleague.adobe.com/docs/core-services/interface/about-core-services/core-services.html?lang=de" format="https" scope="external"> Core Services - Aktivieren Ihrer Lösungen</a>. </p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -91,7 +89,7 @@ In den folgenden Abschnitten werden die minimalen Code-Versionen aufgelistet, di
 
 >[!TIP]
 >
->Sie sollten anstelle der erforderlichen minimalen die neuesten Codeversionen verwenden.
+>Wir empfehlen, dass Sie anstelle der erforderlichen minimalen die neuesten Codeversionen verwenden.
 
 **JavaScript**
 
@@ -112,11 +110,11 @@ In den folgenden Abschnitten werden die minimalen Code-Versionen aufgelistet, di
   <tr> 
    <td colname="col1" morerows="2"> <p> <b> <span class="keyword"> Analytics </span> </b> </p> </td> 
    <td colname="col3"> <p> <span class="codeph"> AppMeasurement.js</span> </p> <p>Siehe <a href="https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=de" format="https" scope="external">AppMeasurement für JavaScript</a>. </p> </td> 
-   <td colname="col4"> <p>1.6.4 oder höher </p> </td> 
+   <td colname="col4"> <p>1.6.4 oder höher. </p> </td> 
   </tr> 
   <tr> 
    <td colname="col3"> <p> <span class="codeph"> „s_code.js“</span> </p> </td> 
-   <td colname="col4"> <p>H.27 </p> <p> <p>Hinweis: <span class="keyword"> Analytics</span> s_code Version H.27 wird mit Version 1.6.0 des Besucher-ID-Service nicht mehr unterstützt. Aktualisieren Sie Ihren Code auf die neueste Version von AppMeasurement. </p> </p> </td> 
+   <td colname="col4"> <p>H.27 </p> <p> <p>Hinweis: <span class="keyword"> Analytics</span> s_code Version H.27 wird mit der Version 1.6.0 des Besucher-ID-Service nicht mehr unterstützt. Aktualisieren Sie Ihren Code auf die neueste Version von AppMeasurement. </p> </p> </td> 
   </tr> 
   <tr> 
    <td colname="col3"> <p>Video Heartbeat </p> <p>Siehe <a href="https://experienceleague.adobe.com/docs/media-analytics/using/media-overview.html?lang=de" format="https" scope="external">Video Heartbeat 2.x für JavaScript</a>. </p> </td> 
